@@ -8,12 +8,12 @@ Also prints the output of weather APIs in this readme.md file!
 <div align="center">
 
 ## Currently
-`Lisbon, Portugal - 2026-12-10 22:25:15`
+`Lisbon, Portugal - 2026-12-11 23:14:56`
 
 <table>
     <tr>
         <th>Hour</th>
-        <td>22 Hours</td>
+        <td>23 Hours</td>
     </tr>
     <tr>
         <th>Conditions</th>
